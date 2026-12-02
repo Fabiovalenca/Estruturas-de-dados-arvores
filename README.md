@@ -84,8 +84,9 @@ Busca pelo numero 99: Nao encontrado
 
 ## 🎬 Vídeo explicativo
 
-O link do vídeo será disponibilizado após
-a publicação no YouTube.
+Assista ao vídeo completo do trabalho no TikTok:
+
+[▶️ Assistir ao vídeo — Árvores em linguagem C](https://vt.tiktok.com/ZSsQd62Cg/)
 
 ## 🛠️ Tecnologias utilizadas
 
